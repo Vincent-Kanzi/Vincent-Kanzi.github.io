@@ -1,3 +1,6 @@
+---
+layout: default
+---
 # 01. Agile Team Charter
 ## OPA Portal Redevelopment
 
