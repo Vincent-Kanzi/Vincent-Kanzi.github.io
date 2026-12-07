@@ -1,3 +1,6 @@
+---
+layout: default
+---
 # 02. User Stories and Tasks
 ## OPA Portal Redevelopment
 
