@@ -1,3 +1,6 @@
+---
+layout: default
+---
 # 05. Agile Logbook and Retrospective
 ## OPA Portal Redevelopment
 
